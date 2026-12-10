@@ -17,6 +17,9 @@ At CPFL Energia, I worked on data science projects involving convolutional neura
 **Skills and Technologies**
 
 **Data Engineering:** Python, SQL, PySpark, ETL/ELT Pipelines, Data Modeling
+
 **Cloud Platforms:** AWS, Azure, Google Cloud Platform, Databricks, BigQuery
+
 **Tools:** Apache Airflow, Azure Data Factory, SSIS, SQL Server, Power BI, DAX
+
 **Machine Learning:** Convolutional Neural Networks, Linear Regression
