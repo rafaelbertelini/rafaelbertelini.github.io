@@ -21,7 +21,7 @@ repository               : "rafaelbertelini.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Perfil.png"
+  avatar           : "Perfilnovo.png"
   name             : "Rafael Bertelini"
   pronouns         : # example: "she/her"  
   bio              : "Data engineering is the living architecture shaping future decisions."
